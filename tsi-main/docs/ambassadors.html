@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/remixicon.css">
+  <script src="js/tw.js"></script>
+  <title>TSI - Ambassadors</title>
+  <style>
+    /* Video background styles */
+    .video-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 0;
+    }
+    
+    /* Mobile menu improvements */
+    #nav {
+      transition: left 0.3s ease-in-out;
+    }
+    
+    /* Ensure content is above video */
+    .content-overlay {
+      position: relative;
+      z-index: 1;
+    }
+    
+    /* Page header with friendly dark gradient */
+    .page-header {
+      position: relative;
+      overflow: hidden;
+      min-height: 260px;
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 45%, #fb923c 100%);
+    }
+    .page-header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top, rgba(248, 113, 113, 0.12), transparent 40%), radial-gradient(circle at bottom right, rgba(251, 146, 60, 0.18), transparent 35%);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .page-header .content-overlay {
+      position: relative;
+      z-index: 1;
+    }
+    .page-header h1,
+    .page-header p {
+      color: #f8fafc;
+      text-shadow: 0 12px 30px rgba(15, 23, 42, 0.35);
+    }
+  </style>
+</head>
+<body>
+<header class="sticky top-0 z-50">
+  <div class="mx-auto bg-slate-950 relative max-w-7xl px-4 sm:px-6 fixed inset-x-0 top-0 z-50 h-16 flex items-center justify-between shadow-xl">
+    <a class="flex items-center gap-3 text-white" href="index.html">
+      <img src="logo.png" class="w-10 sm:w-11" alt="TSI Logo">
+      <span class="font-bold uppercase text-lg sm:text-xl tracking-[0.18em]">TSI</span>
+    </a>
+
+    <div class="flex items-center gap-3">
+      <a href="membership.html" class="inline-flex items-center rounded-full bg-orange-500 px-4 py-2 text-sm font-semibold text-white shadow-lg shadow-orange-500/20 hover:bg-orange-600 transition">Join Now</a>
+      <button onclick="document.getElementById('nav').style.left = '0vw'" class="rounded-full bg-slate-900 p-2 text-gray-200 transition hover:text-white md:hidden" aria-label="Open menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+  
+  <ul id="nav" class="grid grid-cols-2 items-center gap-1 h-screen bg-slate-950 px-5 py-1.5 text-xl sm:text-2xl font-light fixed inset-0 z-40 left-full pb-24 md:left-0 md:h-auto md:pb-1.5 md:relative md:text-sm lg:text-base md:items-center md:flex md:justify-center md:gap-6 lg:gap-8 md:bg-slate-950">
+    <li>
+      <a class="text-white md:text-gray-300 hover:underline hover:text-amber-300 transition" href="index.html">Home</a>
+    </li>
+    <li onclick="this.parentElement.style.left = '100vw'" class="ri-close-line text-4xl bg-slate-900 w-10 flex justify-center items-center place-self-end aspect-square transform -translate-y-1/2 rounded-lg md:hidden text-amber-300 cursor-pointer"></li>
+    <li>
+      <a class="text-white md:text-gray-300 hover:underline hover:text-amber-300 transition" href="about.html">About</a>
+    </li>
+    <li>
+      <a class="text-white md:text-gray-300 hover:underline hover:text-amber-300 transition" href="founder.html">Founder</a>
+    </li>
+    <li>
+      <a class="text-white md:text-gray-300 hover:underline hover:text-amber-300 transition" href="ambassadors.html">Ambassadors</a>
+    </li>
+    <li>
+      <a class="text-white md:text-gray-300 hover:underline hover:text-amber-300 transition" href="programs.html">Programs</a>
+    </li>
+    <li>
+      <a class="text-white md:text-gray-300 hover:underline hover:text-amber-300 transition" href="membership.html">Membership</a>
+    </li>
+    <li>
+      <a class="text-white md:text-gray-300 hover:underline hover:text-amber-300 transition" href="gallery.html">Gallery</a>
+    </li>
+    <li>
+      <a class="text-white md:text-gray-300 hover:underline hover:text-amber-300 transition" href="events.html">Events</a>
+    </li>
+    <li>
+      <a class="text-white md:text-gray-300 hover:underline hover:text-amber-300 transition" href="contact.html">Contact</a>
+    </li>
+  </ul>
+</header>
+
+<section class="page-header py-24">
+  <div class="content-overlay relative z-10 mx-auto max-w-5xl px-4 text-center">
+    <h1 class="text-amber-300 font-bold text-2xl sm:text-3xl md:text-4xl lg:text-5xl">Ambassadors</h1>
+    <p class="text-white sm:text-base md:text-lg mt-3 max-w-2xl mx-auto">Representing our vision across communities with stories of leadership, culture, and talent.</p>
+  </div>
+</section>
+
+<main class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto py-8 sm:py-12">
+  <div class="bg-amber-50 border border-orange-200/60 rounded-3xl p-4 sm:p-6 lg:p-8 shadow-xl">
+    <header class="flex flex-col md:flex-row gap-4 sm:gap-6 lg:gap-8 items-center md:items-start">
+      <img class="aspect-square w-full sm:w-64 md:w-80 lg:w-96 rounded-3xl object-cover shadow-lg" src="gallery/shinah.jpg" alt="Shinah Galandi">
+      <div class="text-center md:text-left md:mt-8">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900">Shinah Galandi</h2>
+        <h4 class=" sm:text-base text-blue-600 uppercase font-bold mt-2">Ambassador for Culture</h4>
+      </div>
+    </header>
+    
+    <div class="mt-6 sm:mt-8 space-y-4 sm:space-y-6">
+      <p class=" sm:text-base text-gray-700 leading-relaxed">
+        Galandi Shinah Daphine was born on 22nd/10/2008 at Uganda Martyrs Hospital Lubaga. Growing up, Shinah showed an early interest in fashion and design. She studied her nursery up to primary two at Mustard Seed Nursery and Primary School, thereafter went to St. Lawrence Junior School - Kabowa in primary three where she completed her Primary Leaving Examinations in 2020/21.
+      </p>
+      
+      <p class=" sm:text-base text-gray-700 leading-relaxed">
+        She joined Elite High School - Entebbe in 2022 and during this period in the year 2024, she joined the Teen Miss Tourism pageant where she emerged:
+      </p>
+      
+      <ul class="list-disc list-inside space-y-2  sm:text-base text-gray-700 ml-4">
+        <li>Teen Miss Tourism Personality 2024-2025</li>
+        <li>Teen Miss Tourism Best Cultural Wear 2024-2025</li>
+        <li>Teen Miss Tourism Best Creative Wear 2024-2025</li>
+      </ul>
+      
+      <p class=" sm:text-base text-gray-700 leading-relaxed">
+        During her reign, she attended the Uganda-China Symposium at Sheraton Hotel in Kampala City.
+      </p>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6 mt-6">
+        <div class="bg-amber-50 p-4 sm:p-5 rounded-lg shadow">
+          <h3 class="font-bold text-blue-600 text-base sm:text-lg mb-3">Favorites</h3>
+          <ul class="space-y-2  sm:text-base text-gray-700">
+            <li><strong>Colour:</strong> Sky Blue</li>
+            <li><strong>Drinks:</strong> Water, Juice</li>
+            <li><strong>Food:</strong> Hawaiian Pizza</li>
+            <li><strong>Book:</strong> The Boy at the Back of the Class, Wasted Beauty</li>
+            <li><strong>Movie:</strong> Kpop Demon Hunters</li>
+            <li><strong>Candy:</strong> Chocolate</li>
+          </ul>
+        </div>
+        
+        <div class="bg-amber-50 p-4 sm:p-5 rounded-lg shadow">
+          <h3 class="font-bold text-blue-600 text-base sm:text-lg mb-3">Hobbies</h3>
+          <ul class="list-disc list-inside space-y-2  sm:text-base text-gray-700">
+            <li>Travelling</li>
+            <li>Reading novels, comics, magazines and the Bible</li>
+            <li>Watching series and movies</li>
+            <li>Art appreciation</li>
+            <li>Fashion</li>
+            <li>Being around kids</li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="bg-slate-900/10 p-4 sm:p-5 rounded-lg mt-4">
+        <h3 class="font-bold text-blue-600 text-base sm:text-lg mb-3">Fun Facts</h3>
+        <ul class="list-disc list-inside space-y-2  sm:text-base text-gray-700">
+          <li>I love the BTS boy band and Central Cee</li>
+          <li>I don't fancy food</li>
+          <li>I love chocolate</li>
+          <li>I love basketball</li>
+          <li>I love unique and cute stuff</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="bg-amber-50 border border-orange-200/60 rounded-3xl p-4 sm:p-6 lg:p-8 shadow-xl">
+    <header class="flex flex-col md:flex-row gap-4 sm:gap-6 lg:gap-8 items-center md:items-start">
+      <img class="aspect-square w-full sm:w-64 md:w-80 lg:w-96 rounded-3xl object-cover shadow-lg" src="gallery/r.png" alt="Racheal Kengiri">
+      <div class="text-center md:text-left md:mt-8">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900">Racheal Kengiri</h2>
+        <h4 class=" sm:text-base text-blue-600 uppercase font-bold mt-2">Ambassador for entertainment</h4>
+      </div>
+    </header>
+    
+    <div class="mt-6 sm:mt-8 space-y-4 sm:space-y-6">
+      <p class=" sm:text-base text-gray-700 leading-relaxed">
+Racheal Kengini was born on 3rd September 2008. From a young age, she demonstrated a strong passion and natural talent for dance and music, interests that have continued to shape her personal and creative journey. She began her education at Aunt Rose Primary School in Ntugamo District, where her talent and enthusiasm for the performing arts became evident. 
+      </p>
+      
+      <p class=" sm:text-base text-gray-700 leading-relaxed">
+        Upon completing her primary education, Racheal joined Buyubuli Secondary School for her O-Level studies, further developing both her academic and artistic abilities. Racheal later advanced to Green Valley High School, where she is currently pursuing her A-Level education.Alongside her studies, she remains deeply committed to nurturing her talent in dance and music, consistently striving for growth and excellence. 
+      </p>
+      
+      <p class=" sm:text-base text-gray-700 leading-relaxed">
+        Driven by determination and passion, Racheal aspires to achieve her dreams and make a meaningful impact through her artistic expression. Her journey reflects resilience, creativity, and a strong commitment to personal development.
+      </p>
+      
+      
+    </div>
+  </div>
+  <div class="bg-amber-50 border border-orange-200/60 rounded-3xl p-4 sm:p-6 lg:p-8 shadow-xl">
+    <header class="flex flex-col md:flex-row gap-4 sm:gap-6 lg:gap-8 items-center md:items-start">
+      <img class="aspect-square w-full sm:w-64 md:w-80 lg:w-96 rounded-3xl object-cover shadow-lg" src="gallery/ah.png" alt="Anitah Hannah">
+      <div class="text-center md:text-left md:mt-8">
+        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-bold text-gray-900">Anitah Hannah</h2>
+        <h4 class=" sm:text-base text-blue-600 uppercase font-bold mt-2">Ambassador</h4>
+      </div>
+    </header>
+    
+    <div class="mt-6 sm:mt-8 space-y-4 sm:space-y-6">
+      <p class=" sm:text-base text-gray-700 leading-relaxed">
+Anitah Hannah is a dynamic and charismatic youth leader who serves as a distinguished Brand Ambassador, dedicated to fostering talent and empowering the next generation. With her natural eloquence and vibrant energy, she represents the organization’s core values with unwavering professionalism and a strong sense of purpose.      </p>
+      
+      <p class=" sm:text-base text-gray-700 leading-relaxed">
+In her role, Anitah excels at bridging the gap between the brand and the community, using her influence to spark creativity and self-belief in young people. She is widely respected for her ability to build genuine connections, making her both an approachable mentor and a high-impact representative. Whether she is leading outreach programs or spearheading talent initiatives, her commitment to driving positive change is always at the forefront.
+      </p>
+      
+      <p class=" sm:text-base text-gray-700 leading-relaxed">
+Driven by a passion for uplifting others, Anitah Hannah stands as a beacon of excellence and ambition. By championing youth development and bold leadership, she continues to inspire her peers to unlock their full potential and take charge of their future success.
+      </p>
+      
+      
+    </div>
+  </div>
+    <div class="bg-amber-50 border border-orange-200/60 rounded-3xl p-4 sm:p-6 lg:p-8 mt-4 mb-6 sm:mb-8 shadow-xl">
+    <header class="flex flex-col md:flex-row gap-4 sm:gap-6 items-center md:items-start">
+      <img class="aspect-square w-full sm:w-48 md:w-56 lg:w-64 rounded-3xl object-cover shadow-lg" src="gallery/bridget.jpg" alt="Nakkazi Bridget">
+      <div class="text-center md:text-left md:mt-4">
+        <h2 class="text-2xl sm:text-2xl lg:text-3xl font-bold text-gray-900">Nakkazi Bridget</h2>
+        <h4 class="text-sm sm:text-sm text-blue-600 uppercase font-bold mt-2"> Ambassador</h4>
+      </div>
+    </header>
+    <p class=" sm:text-base text-gray-700 leading-relaxed mt-4 sm:mt-6">
+      Nakkazi Bridget is an inspiring, confident, and vibrant youth leader who proudly serves as a Brand Ambassador, championing talent development, youth empowerment, and positive influence in her community. Known for her charisma, passion, and exceptional communication skills, Bridget represents the brand with excellence, dedication, and a deep sense of responsibility. As a Brand Ambassador, she plays a vital role in promoting programs, engaging young people, and building a positive image that reflects the organization's mission and values. Bridget uses her influence to inspire confidence, encourage creativity, and motivate fellow youths to explore their abilities and believe in their potential. Her warm personality, high level of professionalism, and natural ability to connect with people have made her a respected figure among peers and a trusted representative of the brand. She actively participates in outreach activities, talent events, and leadership initiatives—consistently demonstrating her commitment to making a meaningful impact. Driven by ambition and a desire to uplift others, Nakkazi Bridget continues to shine as a role model and ambassador of excellence. Through her work, she encourages many young people to step up, show their talent, and take bold steps toward shaping their future.
+    </p>
+  </div>
+
+</main>
+
+<footer class="bg-gray-900">
+  <div class="mx-auto max-w-7xl space-y-8 px-4 py-12 sm:py-16 sm:px-6 lg:space-y-16 lg:px-8">
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+      <div>
+        <div class="text-amber-300 items-center flex gap-2 dark:text-blue-300">
+          <img src="logo.png" class="w-12 sm:w-16" alt="TSI Logo">
+          <b class="text-lg sm:text-xl">Talent Search Initiative</b>
+        </div>
+
+        <p class="mt-4 max-w-xs  sm:text-base text-gray-300">
+          Discovering, nurturing, and showcasing exceptional talents across various sectors for personal and national development.
+        </p>
+
+        <ul class="mt-6 sm:mt-8 flex text-xl sm:text-2xl gap-4 sm:gap-6">
+          <li>
+            <a href="https://www.instagram.com/talentsearchinitiativeuganda?igsh=MTZ4dmNpczZhNWE2YQ==" rel="noreferrer" target="_blank" class="transition hover:opacity-75 text-gray-200" aria-label="Instagram">
+              <span class="ri-instagram-fill"></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://youtube.com/@talentsearchinitiative?si=q5AKKMXVoizNZVcM" rel="noreferrer" target="_blank" class="transition hover:opacity-75 text-gray-200" aria-label="YouTube">
+              <span class="ri-youtube-fill"></span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.tiktok.com/@talent.search.ini?_r=1&_t=ZM-92RBLdBAzFs" rel="noreferrer" target="_blank" class="transition hover:opacity-75 text-gray-200" aria-label="TikTok">
+              <span class="ri-tiktok-fill"></span>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:col-span-2 lg:grid-cols-2">
+        <div>
+          <p class="font-medium text-base sm:text-lg text-white">Quick Links</p>
+
+          <ul class="mt-4 sm:mt-6 space-y-3 sm:space-y-4  sm:text-base">
+            <li>
+              <a href="about.html" class="transition hover:opacity-75 hover:text-amber-300 text-gray-200">About Us</a>
+            </li>
+            <li>
+              <a href="programs.html" class="transition hover:opacity-75 hover:text-amber-300 text-gray-200">Our Programs</a>
+            </li>
+            <li>
+              <a href="events.html" class="transition hover:opacity-75 hover:text-amber-300 text-gray-200">Events</a>
+            </li>
+            <li>
+              <a href="membership.html" class="transition hover:opacity-75 hover:text-amber-300 text-gray-200">Membership</a>
+            </li>
+            <li>
+              <a href="contact.html" class="transition hover:opacity-75 hover:text-amber-300 text-gray-200">Contact Us</a>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <p class="font-medium text-base sm:text-lg text-white">Contact Us</p>
+
+          <ul class="mt-4 sm:mt-6 space-y-3 sm:space-y-4  sm:text-base">
+            <li class="flex items-start gap-2 text-gray-200">
+              <span class="text-lg sm:text-xl ri-map-pin-line flex-shrink-0 mt-0.5"></span>
+              <span>Kampala, Uganda</span>
+            </li>
+            <li class="flex items-start gap-2 text-gray-200">
+              <span class="text-lg sm:text-xl ri-phone-line flex-shrink-0 mt-0.5"></span>
+              <span>0786106501 / 0755388929</span>
+            </li>
+            <li class="flex items-start gap-2 text-gray-200">
+              <span class="text-lg sm:text-xl ri-mail-line flex-shrink-0 mt-0.5"></span>
+              <span class="break-all">info@talentsearchinitiative.click</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-xs sm:text-sm text-gray-400 text-center sm:text-left">
+      © 2026. Talent Search Initiative. All rights reserved.
+    </p>
+    <p class="text-center text-sm text-white underline"><a href="">Developed and Maintained by Amanda Technologies Uganda</a></p>
+  </div>
+</footer>
+
+<script>
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', (e) => {
+    const nav = document.getElementById('nav');
+    const menuButton = document.querySelector('[onclick*="nav"]');
+    if (!nav.contains(e.target) && !menuButton?.contains(e.target) && nav.style.left === '0vw') {
+      nav.style.left = '100vw';
+    }
+  });
+</script>
+</body>
+</html>
